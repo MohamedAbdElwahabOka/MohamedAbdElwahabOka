@@ -52,12 +52,12 @@ I build production web platforms end to end, with a focus on clean architecture,
 <!--START_SECTION:waka-->
 
 ```txt
-TypeScript        388 hrs 40 mins       █████████▒░░░░░░░░░░░░░░░   36.97 %
-Markdown          264 hrs 28 mins       ██████▒░░░░░░░░░░░░░░░░░░   25.16 %
-Other             93 hrs 8 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   08.86 %
-JavaScript        57 hrs 39 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   05.48 %
-JSON              52 hrs 40 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   05.01 %
-Bash              42 hrs 43 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.06 %
+TypeScript        394 hrs 51 mins       █████████▒░░░░░░░░░░░░░░░   37.15 %
+Markdown          268 hrs 28 mins       ██████▒░░░░░░░░░░░░░░░░░░   25.26 %
+Other             93 hrs 10 mins        ██▒░░░░░░░░░░░░░░░░░░░░░░   08.77 %
+JavaScript        57 hrs 39 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   05.42 %
+JSON              53 hrs 11 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   05.00 %
+Bash              42 hrs 43 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.02 %
 ```
 
 <!--END_SECTION:waka-->
